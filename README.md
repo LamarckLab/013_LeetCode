@@ -10,6 +10,8 @@
 LeetCode problem solutions, one Markdown file per problem in [`solutions/`](./solutions).
 Most include multiple approaches with complexity notes.
 
+Topic-by-topic study notes (in Chinese) covering data structures and algorithms from the ground up live in [`notes/`](./notes).
+
 ## Index
 
 | # | Problem | # | Problem | # | Problem |
