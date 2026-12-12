@@ -1,18 +1,22 @@
-<h1 align="center">💻 LeetCode Solutions</h1>
+<h1 align="center">💻 OJ Practice</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solutions-109-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/LeetCode-109-FFA116?style=flat-square" />
+  <img src="https://img.shields.io/badge/KamaCoder-1-07C160?style=flat-square" />
 </p>
 
 ---
 
-LeetCode problem solutions, one Markdown file per problem in [`leetcode_solutions/`](./leetcode_solutions).
+Solutions to algorithm problems from online judges, one Markdown file per problem.
 Most include multiple approaches with complexity notes.
+
+- [`leetcode_solutions/`](./leetcode_solutions) — LeetCode, function-signature style
+- [`kamacoder_solutions/`](./kamacoder_solutions) — KamaCoder, ACM style (read stdin, write stdout)
 
 Topic-by-topic study notes (in Chinese) covering data structures and algorithms from the ground up live in [`notes/`](./notes).
 
-## Index
+## LeetCode Index
 
 | # | Problem | # | Problem | # | Problem |
 |---|---------|---|---------|---|---------|
@@ -53,3 +57,9 @@ Topic-by-topic study notes (in Chinese) covering data structures and algorithms 
 | 3581 | [计算数字中的奇数字母数目](./leetcode_solutions/3581%20%20%E8%AE%A1%E7%AE%97%E6%95%B0%E5%AD%97%E4%B8%AD%E7%9A%84%E5%A5%87%E6%95%B0%E5%AD%97%E6%AF%8D%E6%95%B0%E7%9B%AE.md) | 3616 | [学生替换人数](./leetcode_solutions/3616%20%20%E5%AD%A6%E7%94%9F%E6%9B%BF%E6%8D%A2%E4%BA%BA%E6%95%B0.md) | 3662 | [按频率筛选字符](./leetcode_solutions/3662%20%20%E6%8C%89%E9%A2%91%E7%8E%87%E7%AD%9B%E9%80%89%E5%AD%97%E7%AC%A6.md) |
 | 3667 | [按绝对值排序数组](./leetcode_solutions/3667%20%20%E6%8C%89%E7%BB%9D%E5%AF%B9%E5%80%BC%E6%8E%92%E5%BA%8F%E6%95%B0%E7%BB%84.md) | 3668 | [重排完成顺序](./leetcode_solutions/3668%20%20%E9%87%8D%E6%8E%92%E5%AE%8C%E6%88%90%E9%A1%BA%E5%BA%8F.md) | 3688 | [偶数的按位或运算](./leetcode_solutions/3688%20%20%E5%81%B6%E6%95%B0%E7%9A%84%E6%8C%89%E4%BD%8D%E6%88%96%E8%BF%90%E7%AE%97.md) |
 | 3817 | [数字字符串中的好索引](./leetcode_solutions/3817%20%20%E6%95%B0%E5%AD%97%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E7%9A%84%E5%A5%BD%E7%B4%A2%E5%BC%95.md) |  |  |  |  |
+
+## KamaCoder Index
+
+| # | Problem | # | Problem | # | Problem |
+|---|---------|---|---------|---|---------|
+| 1000 | [A+B问题I](./kamacoder_solutions/1000%20%20A%2BB%E9%97%AE%E9%A2%98I.md) |  |  |  |  |
