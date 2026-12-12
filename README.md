@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-109-FFA116?style=flat-square" />
-  <img src="https://img.shields.io/badge/KamaCoder-1-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/KamaCoder-4-07C160?style=flat-square" />
 </p>
 
 ---
@@ -62,4 +62,5 @@ Topic-by-topic study notes (in Chinese) covering data structures and algorithms 
 
 | # | Problem | # | Problem | # | Problem |
 |---|---------|---|---------|---|---------|
-| 1000 | [A+B问题I](./kamacoder_solutions/1000%20%20A%2BB%E9%97%AE%E9%A2%98I.md) |  |  |  |  |
+| 1000 | [A+B问题I](./kamacoder_solutions/1000%20%20A%2BB%E9%97%AE%E9%A2%98I.md) | 1001 | [A+B问题II](./kamacoder_solutions/1001%20%20A%2BB%E9%97%AE%E9%A2%98II.md) | 1002 | [A+B问题III](./kamacoder_solutions/1002%20%20A%2BB%E9%97%AE%E9%A2%98III.md) |
+| 1003 | [A+B问题IV](./kamacoder_solutions/1003%20%20A%2BB%E9%97%AE%E9%A2%98IV.md) |  |  |  |  |
