@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/LeetCode-109-FFA116?style=flat-square" />
-  <img src="https://img.shields.io/badge/KamaCoder-8-07C160?style=flat-square" />
+  <img src="https://img.shields.io/badge/KamaCoder-11-07C160?style=flat-square" />
 </p>
 
 ---
@@ -64,4 +64,5 @@ Topic-by-topic study notes (in Chinese) covering data structures and algorithms 
 |---|---------|---|---------|---|---------|
 | 1000 | [A+B问题I](./kamacoder_solutions/1000%20%20A%2BB%E9%97%AE%E9%A2%98I.md) | 1001 | [A+B问题II](./kamacoder_solutions/1001%20%20A%2BB%E9%97%AE%E9%A2%98II.md) | 1002 | [A+B问题III](./kamacoder_solutions/1002%20%20A%2BB%E9%97%AE%E9%A2%98III.md) |
 | 1003 | [A+B问题IV](./kamacoder_solutions/1003%20%20A%2BB%E9%97%AE%E9%A2%98IV.md) | 1004 | [A+B问题VII](./kamacoder_solutions/1004%20%20A%2BB%E9%97%AE%E9%A2%98VII.md) | 1005 | [A+B问题VIII](./kamacoder_solutions/1005%20%20A%2BB%E9%97%AE%E9%A2%98VIII.md) |
-| 1006 | [平均绩点](./kamacoder_solutions/1006%20%20%E5%B9%B3%E5%9D%87%E7%BB%A9%E7%82%B9.md) | 1007 | [摆平积木](./kamacoder_solutions/1007%20%20%E6%91%86%E5%B9%B3%E7%A7%AF%E6%9C%A8.md) |  |  |
+| 1006 | [平均绩点](./kamacoder_solutions/1006%20%20%E5%B9%B3%E5%9D%87%E7%BB%A9%E7%82%B9.md) | 1007 | [摆平积木](./kamacoder_solutions/1007%20%20%E6%91%86%E5%B9%B3%E7%A7%AF%E6%9C%A8.md) | 1008 | [奇怪的信](./kamacoder_solutions/1008%20%20%E5%A5%87%E6%80%AA%E7%9A%84%E4%BF%A1.md) |
+| 1009 | [运营商活动](./kamacoder_solutions/1009%20%20%E8%BF%90%E8%90%A5%E5%95%86%E6%B4%BB%E5%8A%A8.md) | 1010 | [共同祖先](./kamacoder_solutions/1010%20%20%E5%85%B1%E5%90%8C%E7%A5%96%E5%85%88.md) |  |  |
